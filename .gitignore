@@ -1,0 +1,20 @@
+# Build Output & Dependencies
+out/
+bin/
+target/
+
+# Data Files (Runtime Persistence)
+*.dat
+*.csv
+
+# IDE Configurations
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
